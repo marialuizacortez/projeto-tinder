@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f5f7fa;
+    height: 100vh;
+    width: 100%;
+    font-family: "Roboto", sans-serif; 
+}
+
+.navbar {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    padding: 10px 0;
+    height: 44px;
+}
+
+.navbar i {
+    font-size: 1.5rem;
+    color: #dadfe6;
+}
+
+.navbar i:nth-child(1) {
+    color: #fe466d;
+}
+
+/* fotos e ações */
+.foto-e-acoes {
+    height: calc(100vh - 45px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foto {
+    width: 98vw;
+    height: 85vh;
+    background: url(./imagens/tasha-foto-tinder.jpg) center/cover;
+    border-radius: 10px;
+    display: flex;
+    align-items: flex-end;
+    color: #eee;
+    -webkit-box-shadow: 0px 10px 13px -7px #00000025, 5px 5px 15px 5px rgba(193,193,193,0.1); 
+  box-shadow: 0px 10px 13px -7px #00000040, 5px 5px 15px 5px rgba(193,193,193,0.1);
+}
+
+.foto-e-texto {
+    background: #ededed;
+background: linear-gradient(180deg, rgba(237, 237, 237, 0) 50%, rgba(0, 0, 0, 0.95) 100%);
+}
+
+.foto-nome-idade {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    font-size: 1.4rem;
+    gap: 15px;
+}
+
+.foto-nome-idade h2:nth-child(1) {
+    font-weight: 400
+}
+
+.bio {
+    line-height: 1.7rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.foto-bio {
+    line-height: 1.7rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* ações */
+.acoes {
+    display: flex;
+    flex: auto;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+ .acao {
+    background: #fff;
+    box-shadow: 0 2px 6px 0 rgba(112, 125, 134, 0.14);
+    height: 60px;
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 50%;
+    font-size: 2rem;
+    transition: transform 500 ms ease;
+    border-radius: 25px;
+}
+
+.acao:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.acoes .acao:nth-child(1) {
+    color: #fd5068;
+}
+
+
+.acoes .acao:nth-child(2) {
+    margin: 0 1rem;
+    color: #2db1ff;
+    height: 48px;
+    width: 48px;
+    font-size: 1.5rem;
+}
+
+
+.acoes .acao:nth-child(3) {
+    color: #1be4a1;
+}
+
+/* Desktop View */
+
+@media(min-width: 1025px) {
+    .photo {
+        width: 367px;
+        height: 684px;
+    }
+
+    .navbar {
+        width: 400px;
+        margin: auto;
+    }
+}
